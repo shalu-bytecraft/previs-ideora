@@ -187,7 +187,7 @@ Then open **http://localhost:8501**.
 | **Sameehita Ghosh (Team Lead)** | Team host, handled registration, built the UI, assisted with coding and suggested features, Project idea. |
 | **Shalu Kumari** | Wrote the code, structured the project and built the Streamlit app. |
 | **Tiyasha Bhattacharya** | Project idea, added special tools and designs to the UI, added features and built the MVP |
-| **Mohip Ghosh** | Suggested features to add and built the MVP. |
+| **Sharanya Chowdhary** | Suggested features to add and built the MVP. |
 
 ---
 
